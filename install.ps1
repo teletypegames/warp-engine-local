@@ -274,8 +274,8 @@ if (-not $Builders) {
   $Builders = "none"
   if ($interactive) {
     BoxTop "BUILDER IMAGES"
-    BoxLine "Pull the builder images now? They are large (Godot,"
-    BoxLine "Bevy: several GB), and the pipelines pull them anyway."
+    BoxLine "Pull the builder images now? They are large (Godot:"
+    BoxLine "several GB), and the pipelines pull them anyway."
     $choice = Menu 0 @("No: the pipelines pull them when they need them", "All of them", "Some: type their names")
     if ($choice -eq 1) { $Builders = "all" }
     elseif ($choice -eq 2) {

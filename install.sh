@@ -596,8 +596,8 @@ if [ -z "$builders" ]; then
   if [ "$interactive" = 1 ]; then
     names=$(platform_images | cut -d' ' -f1 | tr '\n' ' ')
     box_top "BUILDER IMAGES"
-    box_line "Pull the builder images now? They are large (Godot,"
-    box_line "Bevy: several GB), and the pipelines pull them anyway."
+    box_line "Pull the builder images now? They are large (Godot:"
+    box_line "several GB), and the pipelines pull them anyway."
     menu 0 "No: the pipelines pull them when they need them" "All of them" "Some: type their names"
     case "$choice" in
       1) builders=all ;;
